@@ -1,6 +1,5 @@
 # Environment files and secrets
 .env
-config.py
 gen-lang-client.json
 
 # Python cache and build artifacts
