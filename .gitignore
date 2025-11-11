@@ -1,0 +1,27 @@
+# Environment files and secrets
+.env
+config.py
+gen-lang-client.json
+
+# Python cache and build artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Streamlit & local data
+.streamlit/secrets.toml
+vectorstore/
+*.pdf
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
