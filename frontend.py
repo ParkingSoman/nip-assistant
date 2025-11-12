@@ -1,7 +1,10 @@
 from src.load_google_json import load_google_json
 load_google_json()
 
+import os 
+
 import streamlit as st
+st.write(os.path.exists("gen-lang-client.json"))        # should be True)
 from src.rag import ContextLLM
 
 
