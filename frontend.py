@@ -1,10 +1,16 @@
 from src.load_google_json import load_google_json
+import json
 load_google_json()
 
 import os 
 
 import streamlit as st
 st.write(os.path.exists("gen-lang-client.json"))        # should be True)
+
+with open("gen-lang-client.json") as f:
+    data = json.load(f)
+
+    st.write(json.dumps(data, indent=2))
 '''
 from src.rag import ContextLLM
 
