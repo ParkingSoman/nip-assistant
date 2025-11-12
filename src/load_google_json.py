@@ -1,4 +1,17 @@
-from .config import *
+from .config import (
+    GOOGLE_TYPE,
+    GOOGLE_PROJID,
+    GOOGLE_PKEYID,
+    GOOGLE_PKEY,
+    GOOGLE_CLIENT_EMAIL,
+    GOOGLE_CLIENT_ID,
+    GOOGLE_AUTH_URI,
+    GOOGLE_TOKEN_URI,
+    GOOGLE_AUTH_CERT,
+    GOOGLE_CLIENT_CERT,
+    GOOGLE_UNIVERSE,
+)
+
 import json
 
 FILE_NAME = "gen-lang-client.json"
