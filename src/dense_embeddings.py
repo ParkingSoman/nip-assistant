@@ -3,7 +3,7 @@ from google import genai
 
 class GeminiEmbeddings(Embeddings):
     def __init__(self, model="gemini-embedding-001"):
-        self.client = genai.Client()
+        self.client = genai.Client(vertexai=True)
         self.model = model
     
     def embed_query(self, text):
