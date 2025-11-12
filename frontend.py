@@ -1,5 +1,9 @@
+from src.load_google_json import load_google_json
+load_google_json()
+
 import streamlit as st
 from src.rag import ContextLLM
+
 
 @st.cache_resource
 def load_llm():
