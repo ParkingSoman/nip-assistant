@@ -1,7 +1,6 @@
 import os
 
 from qdrant_client import QdrantClient
-from qdrant_client.models import Distance, VectorParams
 from langchain_qdrant import QdrantVectorStore
 from langchain_community.document_loaders import WebBaseLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
@@ -24,6 +23,7 @@ class VectorStoreBuilder():
         # TODO: Try using BM25 rather than FastEmbedSparse for better results? 
         # You already use semantic info within dense embeddings, your 
         # sparse embeddings should be purely lexical to balance it out
+
         self.sparse_embeddings = sparse_embeddings or FastEmbedSparse(model_name="prithivida/Splade_PP_en_v1")
         self.client = QdrantClient(url=self.qdrant_url, api_key=self.api_key) #TODO: Do not pass api key, may get logged
         self.urls = list()

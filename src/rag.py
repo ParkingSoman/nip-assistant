@@ -32,7 +32,7 @@ class ContextLLM():
     def __init__(self, system_message: str = SYSTEM_MESSAGE, 
                 retrieval_model: str ="microsoft/Phi-3-mini-4k-instruct", 
                 answer_model: str ="meta-llama/Llama-3.1-8B-Instruct", 
-                vectorstore_builder: VectorStoreBuilder = VectorStoreBuilder()):
+                vectorstore_builder: VectorStoreBuilder = None):
         
         self.system_message = system_message
         '''
@@ -52,7 +52,7 @@ class ContextLLM():
             temperature=0.1 # Lower temperature improves consistency among answers
         ))
 
-        self.vectorstore_builder = vectorstore_builder
+        self.vectorstore_builder = vectorstore_builder or VectorStoreBuilder()
         self.vectorstore = self.vectorstore_builder.get_vectorstore()
 
     def respond(self, query: str):
