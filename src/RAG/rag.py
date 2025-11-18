@@ -37,7 +37,7 @@ class ContextLLM():
         self.system_message = system_message
         '''
         self.retrieval_llm = ChatHuggingFace(llm=HuggingFaceEndpoint(
-            repo_id=retrieval_model, 
+            repo_id=retrieval_model,
             huggingfacehub_api_token=HUGGINGFACE_API_TOKEN,
             max_new_tokens=200, # Fewer tokens needed for retrieval instructions
             temperature=0.5 # Greater temperature improves recall
