@@ -1,4 +1,4 @@
-from .config import (
+from .rag_config import (
     GOOGLE_TYPE,
     GOOGLE_PROJID,
     GOOGLE_PKEYID,

@@ -1,7 +1,7 @@
 from langchain_huggingface import ChatHuggingFace, HuggingFaceEndpoint
 from .vectorstore import VectorStoreBuilder
 
-from .config import HUGGINGFACE_API_TOKEN
+from .rag_config import HUGGINGFACE_API_TOKEN
 
 SYSTEM_MESSAGE = '''
 You are an analytical research assistant specializing in U.S. Federal and Intelligence policy.

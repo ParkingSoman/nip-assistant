@@ -9,7 +9,7 @@ from langchain_qdrant import RetrievalMode
 from langchain_qdrant import FastEmbedSparse
 from .dense_embeddings import GeminiEmbeddings
 
-from .config import *
+from .rag_config import *
 
 class VectorStoreBuilder():
     def __init__(self, docs_list=DOCS_LIST, qdrant_url=QDRANT_URL, 
