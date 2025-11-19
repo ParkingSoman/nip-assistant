@@ -2,15 +2,13 @@ import streamlit as st
 import os
 from pypdf import PdfReader
 
-# configure nltk
-def get_app_root():
-    return os.path.abspath(os.path.join(__file__, "..", ".."))
-
+# nltk setup
+import pathlib
 import nltk
-nltk_data_path = os.path.join(get_app_root(), "nltk")
+APP_ROOT = str(pathlib.Path(__file__).resolve().parents[1])
+nltk_data_path = os.path.join(APP_ROOT, "nltk_models")
+os.makedirs(nltk_data_path, exist_ok=True)
 nltk.data.path.append(nltk_data_path)
-nltk.download("punkt", quiet=True)
-nltk.download("punkt_tab", quiet=True)
 
 st.title("Keyword Context Finder")
 
