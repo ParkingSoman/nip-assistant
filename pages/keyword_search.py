@@ -6,9 +6,11 @@ from pypdf import PdfReader
 import pathlib
 import nltk
 APP_ROOT = str(pathlib.Path(__file__).resolve().parents[1])
-nltk_data_path = os.path.join(APP_ROOT, "nltk_models")
+nltk_data_path = os.path.join(APP_ROOT, "nltk")
 os.makedirs(nltk_data_path, exist_ok=True)
 nltk.data.path.append(nltk_data_path)
+nltk.download("punkt", quiet=True)
+nltk.download("punkt_tab", quiet=True)
 
 st.title("Keyword Context Finder")
 
